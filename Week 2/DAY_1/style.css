@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: none;
+
+    
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+.navlinks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.navlinks a{
+    color: black;
+}
+
+.navlinks button{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: linear-gradient(to right, purple, blue);
+    color: white;
+}
+
+.heroTextContainer h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.heroTextContainer div button{
+    border: none;
+    background: linear-gradient(to right, cyan, blue, purple);
+    padding: 10px 40px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.heroTextContainer div button:nth-child(2){
+    background: transparent;
+    color: black;
+}
+
+.heroSection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.heroTextContainerSecond div button{
+    border: none;
+    background: linear-gradient(to right, cyan, blue, purple);
+    padding: 10px 40px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.heroTextContainerSecond div button:nth-child(2){
+    background: transparent;
+    color: black;
+    border: solid;
+    padding: 10px 40px;
+    margin-left: 20px;
+    border-width: 0.5px;
+}
+
+.heroSectionSecond{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 250px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.heroTextContainerSecond h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.heroSectionSecond div img{
+    border-top-right-radius: 50px;
+}
+
+.leftimage{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.heroTextContainerThird h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.heroSectionThird{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 250px;
+    align-items: center;
+    flex-wrap: wrap;
+}
